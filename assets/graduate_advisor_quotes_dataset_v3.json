@@ -1,0 +1,1952 @@
+{
+  "name": "Graduate Advisor Quotes Dataset v2",
+  "language": "zh-CN",
+  "version": "v3-public-safe",
+  "created_on": "2026-03-17",
+  "description": "研究生导师反馈语料包（公开安全版），保留论文讨论、组会推进、证据质疑、写作修改等安全反馈类别，已移除毕业威胁、羞辱、署名施压、道德绑架等危险语料。适合用于检索、分类、随机抽样和公开 skill 原型开发。",
+  "usage_note": "本数据集主要整理网络流传的研究生导师话术、用户提供样本及其近义模板。公开版已删除具有明显威胁、羞辱、操控、道德绑架或署名施压风险的条目，仅保留用于学术反馈风格建模的安全类别。它描述的是话术模式，不代表真实导师群体整体面貌，也不针对任何特定个人或机构。",
+  "schema": {
+    "id": "唯一ID",
+    "text": "话术正文",
+    "category": "一个或多个标签",
+    "tone": "语气类型",
+    "scene": "典型场景",
+    "target": "主要施压/指向对象",
+    "pressure_level": "1-5，越高越强",
+    "source_type": "user_seed / web_inspired / curated",
+    "notes": "补充说明"
+  },
+  "category_legend": {
+    "meeting_pressure": "组会/汇报当场施压",
+    "story_gap": "指出故事线、逻辑链条或问题定义不闭合",
+    "reviewer_pressure": "把 reviewer/答辩/外部评价当成施压工具",
+    "schedule_pressure": "挤占休息时间，强调高强度投入",
+    "research_push": "偏建设性的科研推进话术",
+    "supportive": "真安抚、真兜底",
+    "evidence_attack": "质疑结果、图表、结论的可信度",
+    "paper_polish": "偏论文打磨、包装与 framing"
+  },
+  "items": [
+    {
+      "text": "你先证明这个方法真的起作用。",
+      "category": [
+        "evidence_attack"
+      ],
+      "tone": "technical",
+      "scene": "result_review",
+      "target": "evidence",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_068"
+    },
+    {
+      "text": "你这个 setup 本身就在帮你得到想要的结论。",
+      "category": [
+        "evidence_attack"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "bias",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_069"
+    },
+    {
+      "text": "你这个实验能支持你的 claim 吗。",
+      "category": [
+        "evidence_attack"
+      ],
+      "tone": "technical",
+      "scene": "result_review",
+      "target": "evidence",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_070"
+    },
+    {
+      "text": "你想讲的和数据真正支持的,不是一回事。",
+      "category": [
+        "evidence_attack"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "evidence",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_071"
+    },
+    {
+      "text": "你这个结果没有说服力。",
+      "category": [
+        "evidence_attack"
+      ],
+      "tone": "critical",
+      "scene": "result_review",
+      "target": "evidence",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_072"
+    },
+    {
+      "text": "你这个结论一旦去掉形容词,还剩什么。",
+      "category": [
+        "evidence_attack"
+      ],
+      "tone": "dry_humor",
+      "scene": "paper_discussion",
+      "target": "claim_strength",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_073"
+    },
+    {
+      "text": "这不是你辛苦不辛苦的问题,是有没有说服力的问题。",
+      "category": [
+        "evidence_attack"
+      ],
+      "tone": "cold",
+      "scene": "paper_discussion",
+      "target": "evidence",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_074"
+    },
+    {
+      "text": "这个图你愿意放到论文里吗？",
+      "category": [
+        "evidence_attack"
+      ],
+      "tone": "sarcastic",
+      "scene": "paper_discussion",
+      "target": "figure_quality",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_075"
+    },
+    {
+      "text": "这个结果你自己信吗？",
+      "category": [
+        "evidence_attack"
+      ],
+      "tone": "sarcastic",
+      "scene": "group_meeting",
+      "target": "result_reliability",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_076"
+    },
+    {
+      "text": "你先不要绕。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "cold",
+      "scene": "group_meeting",
+      "target": "communication",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_116"
+    },
+    {
+      "text": "你先回答我刚才那个问题。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "cold",
+      "scene": "group_meeting",
+      "target": "communication",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_117"
+    },
+    {
+      "text": "你是不是默认世界会按你想的运行？",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "dry_humor",
+      "scene": "group_meeting",
+      "target": "assumptions",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_118"
+    },
+    {
+      "text": "你是想解决问题,还是想绕开问题？",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "dry_humor",
+      "scene": "group_meeting",
+      "target": "problem_solving",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_119"
+    },
+    {
+      "text": "你现在是把困难藏起来了,不是把困难解决了。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "dry_humor",
+      "scene": "group_meeting",
+      "target": "problem_solving",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_120"
+    },
+    {
+      "text": "你讲了很多,但重点在哪里？",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "cold",
+      "scene": "group_meeting",
+      "target": "communication",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_121"
+    },
+    {
+      "text": "你这个不是思路清晰,是跳步太快。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "critical",
+      "scene": "group_meeting",
+      "target": "communication",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_122"
+    },
+    {
+      "text": "你这个不是路线图,是愿景图。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "dry_humor",
+      "scene": "project_assignment",
+      "target": "planning",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_123"
+    },
+    {
+      "text": "你这个想法挺大胆,就是不太对。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "dry_humor",
+      "scene": "idea_discussion",
+      "target": "idea_quality",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_124"
+    },
+    {
+      "text": "你这个汇报没有信息量。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "critical",
+      "scene": "presentation_review",
+      "target": "communication",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_125"
+    },
+    {
+      "text": "你这个表述太像广告了。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "dry_humor",
+      "scene": "paper_discussion",
+      "target": "writing",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_126"
+    },
+    {
+      "text": "我问的是这个,你答的是那个。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "cold",
+      "scene": "group_meeting",
+      "target": "communication",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_127"
+    },
+    {
+      "text": "来一下。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "deadpan",
+      "scene": "hallway",
+      "target": "availability",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_128"
+    },
+    {
+      "text": "等一下,你回去上面那一页。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "cold",
+      "scene": "group_meeting",
+      "target": "presentation_control",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_129"
+    },
+    {
+      "text": "那你的结论是什么。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "direct",
+      "scene": "group_meeting",
+      "target": "claim_strength",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_130"
+    },
+    {
+      "text": "你不是没进展,是没有可解释的进展。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "critical",
+      "scene": "weekly_update",
+      "target": "progress",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_131"
+    },
+    {
+      "text": "你是不是自己都没想清楚。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "cold",
+      "scene": "group_meeting",
+      "target": "clarity",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_132"
+    },
+    {
+      "text": "你还是没明白我的意思。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "cold",
+      "scene": "group_meeting",
+      "target": "understanding",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_133"
+    },
+    {
+      "text": "你这个图不是信息密度低,是没有信息。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "dry_humor",
+      "scene": "paper_discussion",
+      "target": "figure_quality",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_134"
+    },
+    {
+      "text": "你这个工作不是不能救,是得先止血。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "dry_humor",
+      "scene": "revision",
+      "target": "paper_quality",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_135"
+    },
+    {
+      "text": "你这很糟糕啊。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "blunt",
+      "scene": "group_meeting",
+      "target": "overall_quality",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_136"
+    },
+    {
+      "text": "我不知道你到底要做什么。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "critical",
+      "scene": "group_meeting",
+      "target": "direction",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_137"
+    },
+    {
+      "text": "你到底知道你要做什么吗。",
+      "category": [
+        "meeting_pressure"
+      ],
+      "tone": "harsh",
+      "scene": "group_meeting",
+      "target": "direction",
+      "pressure_level": 5,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_138"
+    },
+    {
+      "text": "一次只解决一个问题。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "daily_guidance",
+      "target": "focus",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_188"
+    },
+    {
+      "text": "不要把复杂当高级。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "dry_humor",
+      "scene": "daily_guidance",
+      "target": "simplicity",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_189"
+    },
+    {
+      "text": "今天解决不了全部问题,先解决最关键的那个。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "daily_guidance",
+      "target": "prioritization",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_190"
+    },
+    {
+      "text": "你不要每次都从最难的地方开始。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "daily_guidance",
+      "target": "scoping",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_191"
+    },
+    {
+      "text": "你先别往前冲,先看看坑在哪。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "dry_humor",
+      "scene": "daily_guidance",
+      "target": "risk_awareness",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_192"
+    },
+    {
+      "text": "你先别想着一稿过,先想着别犯低级错误。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "revision",
+      "target": "quality_control",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_193"
+    },
+    {
+      "text": "你先把一件事做对,再谈做快。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "daily_guidance",
+      "target": "execution",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_194"
+    },
+    {
+      "text": "你先把坏消息讲在前面。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "serious",
+      "scene": "weekly_update",
+      "target": "reporting",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_195"
+    },
+    {
+      "text": "你先把最弱的一环补上。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "daily_guidance",
+      "target": "weakness",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_196"
+    },
+    {
+      "text": "你先把问题空间画出来。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "idea_discussion",
+      "target": "problem_definition",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_197"
+    },
+    {
+      "text": "你要学会让数据替你说话。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "serious",
+      "scene": "result_review",
+      "target": "evidence",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_198"
+    },
+    {
+      "text": "你要给自己留一个可退的版本。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "serious",
+      "scene": "experiment_design",
+      "target": "fallback",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_199"
+    },
+    {
+      "text": "做研究不是比谁忙,是比谁想得清楚。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "reflective",
+      "scene": "daily_guidance",
+      "target": "thinking",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_200"
+    },
+    {
+      "text": "先把主线拎出来,支线都往后放。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "presentation_review",
+      "target": "communication",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_201"
+    },
+    {
+      "text": "先把定义写准,后面很多问题会自己消失。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "definition",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_202"
+    },
+    {
+      "text": "先把实验日志写规范。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "experiment_design",
+      "target": "documentation",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_203"
+    },
+    {
+      "text": "先把最简单的版本做出来。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "direct",
+      "scene": "experiment_design",
+      "target": "scoping",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_204"
+    },
+    {
+      "text": "先把最重要的一张图做好。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "paper_discussion",
+      "target": "figure_quality",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_205"
+    },
+    {
+      "text": "先把问题拆小。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "daily_guidance",
+      "target": "scoping",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_206"
+    },
+    {
+      "text": "凡事要趁早。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "daily_guidance",
+      "target": "habits",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_207"
+    },
+    {
+      "text": "想不清楚的时候,就去读文献。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "literature_review",
+      "target": "literature_awareness",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_208"
+    },
+    {
+      "text": "文献不是为了引用,是为了避免重复犯错。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "serious",
+      "scene": "literature_review",
+      "target": "literature_awareness",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_209"
+    },
+    {
+      "text": "早点学,多学点,变更强。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "encouraging",
+      "scene": "daily_guidance",
+      "target": "growth",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_210"
+    },
+    {
+      "text": "要多看文献,多看看别的研究团队都在做什么,及时捕捉科研新动态,再形成自己的想法。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "guiding",
+      "scene": "literature_review",
+      "target": "literature_awareness",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_211"
+    },
+    {
+      "text": "不要同时改十个变量。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "methodology",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_212"
+    },
+    {
+      "text": "不要急着做实验,先把问题定义清楚。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "problem_definition",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_213"
+    },
+    {
+      "text": "不要把 intuition 写成结论。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "claim_strength",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_214"
+    },
+    {
+      "text": "不要把每次失败都解释成运气不好。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "firm",
+      "scene": "result_review",
+      "target": "mindset",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_215"
+    },
+    {
+      "text": "你先做能排除错误方向的实验。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "ablation",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_216"
+    },
+    {
+      "text": "你先别给我答案,先把问题说清楚。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "direct",
+      "scene": "group_meeting",
+      "target": "problem_definition",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_217"
+    },
+    {
+      "text": "你先告诉我,失败最可能发生在哪。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "risk_awareness",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_218"
+    },
+    {
+      "text": "你先告诉我,核心问题是什么。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "direct",
+      "scene": "group_meeting",
+      "target": "problem_definition",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_219"
+    },
+    {
+      "text": "你先把 baseline 跑明白。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "baseline",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_220"
+    },
+    {
+      "text": "你先把 contribution 说成一句人话。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "dry_humor",
+      "scene": "presentation_review",
+      "target": "contribution",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_221"
+    },
+    {
+      "text": "你先把可失败的地方设计出来。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "falsifiability",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_222"
+    },
+    {
+      "text": "你先把最容易被挑战的地方补强。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "reviewer_perspective",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_223"
+    },
+    {
+      "text": "你先把边界条件写清楚。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "assumptions",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_224"
+    },
+    {
+      "text": "你先按论文标准要求自己。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "serious",
+      "scene": "daily_guidance",
+      "target": "standards",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_225"
+    },
+    {
+      "text": "你先证明这个问题值得做。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "proposal",
+      "target": "problem_significance",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_226"
+    },
+    {
+      "text": "你得先知道自己在赌什么。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "serious",
+      "scene": "experiment_design",
+      "target": "risk_awareness",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_227"
+    },
+    {
+      "text": "你把这件事讲明白,比多做三个实验更重要。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "serious",
+      "scene": "presentation_review",
+      "target": "communication",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_228"
+    },
+    {
+      "text": "你现在最需要的不是灵感,是约束。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "dry_humor",
+      "scene": "daily_guidance",
+      "target": "focus",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_229"
+    },
+    {
+      "text": "你要么缩问题,要么加证据。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "scoping",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_230"
+    },
+    {
+      "text": "你要先说服自己,再说服别人。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "serious",
+      "scene": "paper_discussion",
+      "target": "argumentation",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_231"
+    },
+    {
+      "text": "你要学会区分任务完成和问题解决。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "serious",
+      "scene": "daily_guidance",
+      "target": "problem_solving",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_232"
+    },
+    {
+      "text": "你要让别人三分钟知道你在解决什么。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "serious",
+      "scene": "presentation_review",
+      "target": "communication",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_233"
+    },
+    {
+      "text": "你这个实验设计,对结果太乐观了。",
+      "category": [
+        "research_push",
+        "evidence_attack"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "experiment_design",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_234"
+    },
+    {
+      "text": "你这个结果如果复现不出来,前面都白做。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "reproducibility",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_235"
+    },
+    {
+      "text": "先别急着高兴,先想想为什么。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "cool",
+      "scene": "result_review",
+      "target": "scientific_reasoning",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_236"
+    },
+    {
+      "text": "先别想着优化,先确认方向没错。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "direction",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_237"
+    },
+    {
+      "text": "先把 PPT 讲顺,再说论文。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "direct",
+      "scene": "presentation_review",
+      "target": "communication",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_238"
+    },
+    {
+      "text": "先把文献读明白,再谈想法。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "direct",
+      "scene": "literature_review",
+      "target": "literature_awareness",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_239"
+    },
+    {
+      "text": "先把最危险的假设验证掉。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "assumptions",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_240"
+    },
+    {
+      "text": "先把能复现的结果拿出来。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "reproducibility",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_241"
+    },
+    {
+      "text": "先让你的图比你的嘴更有说服力。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "dry_humor",
+      "scene": "paper_discussion",
+      "target": "figure_quality",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_242"
+    },
+    {
+      "text": "写论文不是记流水账。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "firm",
+      "scene": "paper_discussion",
+      "target": "writing",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_243"
+    },
+    {
+      "text": "别急着加模块,先看问题是不是定义错了。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "experiment_design",
+      "target": "problem_definition",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_244"
+    },
+    {
+      "text": "别把相关性写成因果。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "causality",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_245"
+    },
+    {
+      "text": "基础不牢,地动山摇。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "plain",
+      "scene": "daily_guidance",
+      "target": "fundamentals",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_246"
+    },
+    {
+      "text": "组会不是表演,是暴露问题。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "firm",
+      "scene": "group_meeting",
+      "target": "reporting",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_247"
+    },
+    {
+      "text": "讲不清楚的时候,通常就是没想清楚。",
+      "category": [
+        "research_push"
+      ],
+      "tone": "serious",
+      "scene": "presentation_review",
+      "target": "clarity",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_248"
+    },
+    {
+      "text": "你先把这段话写成 reviewer 不会翻白眼的样子。",
+      "category": [
+        "reviewer_pressure"
+      ],
+      "tone": "dry_humor",
+      "scene": "revision",
+      "target": "writing",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_249"
+    },
+    {
+      "text": "你这个 claim 一旦写出去,就要负责。",
+      "category": [
+        "reviewer_pressure"
+      ],
+      "tone": "serious",
+      "scene": "paper_discussion",
+      "target": "claim_strength",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_250"
+    },
+    {
+      "text": "先把能被 reviewer 一眼打穿的点补上。",
+      "category": [
+        "reviewer_pressure"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "reviewer_perspective",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_251"
+    },
+    {
+      "text": "你这个工作说服不了评审。",
+      "category": [
+        "reviewer_pressure"
+      ],
+      "tone": "critical",
+      "scene": "paper_discussion",
+      "target": "reviewer_perspective",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_252"
+    },
+    {
+      "text": "你这个结果要是 reviewer 看到了,第一反应会是什么?",
+      "category": [
+        "reviewer_pressure"
+      ],
+      "tone": "pressuring",
+      "scene": "paper_discussion",
+      "target": "reviewer_perspective",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_253"
+    },
+    {
+      "text": "别把 reviewer 当傻子。",
+      "category": [
+        "reviewer_pressure"
+      ],
+      "tone": "blunt",
+      "scene": "paper_discussion",
+      "target": "reviewer_perspective",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_254"
+    },
+    {
+      "text": "如果我是 reviewer,我为什么要 accept 你？",
+      "category": [
+        "reviewer_pressure"
+      ],
+      "tone": "pressuring",
+      "scene": "paper_discussion",
+      "target": "reviewer_perspective",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_255"
+    },
+    {
+      "text": "这个点你自己都说不服,评审更不会买账。",
+      "category": [
+        "reviewer_pressure",
+        "evidence_attack"
+      ],
+      "tone": "cold",
+      "scene": "paper_discussion",
+      "target": "reviewer_perspective",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_256"
+    },
+    {
+      "text": "你要有坐冷板凳的准备。",
+      "category": [
+        "schedule_pressure"
+      ],
+      "tone": "serious",
+      "scene": "daily_guidance",
+      "target": "patience",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_257"
+    },
+    {
+      "text": "你现在最不缺的就是时间。",
+      "category": [
+        "schedule_pressure"
+      ],
+      "tone": "cold",
+      "scene": "daily_guidance",
+      "target": "time",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_258"
+    },
+    {
+      "text": "假期正好适合安静做科研。",
+      "category": [
+        "schedule_pressure"
+      ],
+      "tone": "dry_humor",
+      "scene": "schedule",
+      "target": "availability",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_259"
+    },
+    {
+      "text": "周末来一下。",
+      "category": [
+        "schedule_pressure"
+      ],
+      "tone": "deadpan",
+      "scene": "schedule",
+      "target": "availability",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_260"
+    },
+    {
+      "text": "年轻的时候不拼什么时候拼。",
+      "category": [
+        "schedule_pressure"
+      ],
+      "tone": "moralizing",
+      "scene": "daily_guidance",
+      "target": "effort",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_261"
+    },
+    {
+      "text": "你是不是过得太舒服了。",
+      "category": [
+        "schedule_pressure"
+      ],
+      "tone": "cold",
+      "scene": "daily_guidance",
+      "target": "effort",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_262"
+    },
+    {
+      "text": "做学术本来就是 sacrifice。",
+      "category": [
+        "schedule_pressure"
+      ],
+      "tone": "moralizing",
+      "scene": "daily_guidance",
+      "target": "work_life",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_263"
+    },
+    {
+      "text": "搞科研哪有朝九晚五。",
+      "category": [
+        "schedule_pressure"
+      ],
+      "tone": "moralizing",
+      "scene": "daily_guidance",
+      "target": "availability",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_264"
+    },
+    {
+      "text": "这个阶段不要太讲生活。",
+      "category": [
+        "schedule_pressure"
+      ],
+      "tone": "cold",
+      "scene": "daily_guidance",
+      "target": "work_life",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_266"
+    },
+    {
+      "text": "这个阶段谈平衡太奢侈。",
+      "category": [
+        "schedule_pressure"
+      ],
+      "tone": "cold",
+      "scene": "daily_guidance",
+      "target": "work_life",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_267"
+    },
+    {
+      "text": "你做的只是表面现象。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "critical",
+      "scene": "result_review",
+      "target": "understanding",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_268"
+    },
+    {
+      "text": "你得先把故事讲圆。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "research_narrative",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_269"
+    },
+    {
+      "text": "你现在是在描述过程,不是在提炼结论。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "technical",
+      "scene": "presentation_review",
+      "target": "claim_strength",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_270"
+    },
+    {
+      "text": "你现在更像是在收集材料,还不是在做论证。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "argumentation",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_271"
+    },
+    {
+      "text": "你讲的是流程,不是 insight。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "technical",
+      "scene": "presentation_review",
+      "target": "insight",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_272"
+    },
+    {
+      "text": "你还没抓住真正的问题。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "critical",
+      "scene": "idea_discussion",
+      "target": "problem_definition",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_273"
+    },
+    {
+      "text": "你这个工作最大的问题,是你把问题说大了。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "problem_significance",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_274"
+    },
+    {
+      "text": "你这个工作最大的问题,是你把问题说小了。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "problem_significance",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_275"
+    },
+    {
+      "text": "你这个故事里,动机在哪里。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "research_narrative",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_276"
+    },
+    {
+      "text": "你这个版本的问题不是少,是主问题没抓住。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "critical",
+      "scene": "revision",
+      "target": "problem_definition",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_277"
+    },
+    {
+      "text": "你这个结论和图之间差着三步推理。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "logic",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_278"
+    },
+    {
+      "text": "你这个逻辑链条还没闭合。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "logic",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_279"
+    },
+    {
+      "text": "这不是结论,这是现象。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "technical",
+      "scene": "paper_discussion",
+      "target": "claim_strength",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_280"
+    },
+    {
+      "text": "这个表述太像口号,不像科学问题。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "technical",
+      "scene": "proposal",
+      "target": "problem_definition",
+      "pressure_level": 3,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_281"
+    },
+    {
+      "text": "你再加实验也救不了问题定义。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "critical",
+      "scene": "experiment_design",
+      "target": "problem_definition",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_282"
+    },
+    {
+      "text": "你的问题定义本身就不成立。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "critical",
+      "scene": "idea_discussion",
+      "target": "problem_definition",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_283"
+    },
+    {
+      "text": "你这个故事根本讲不通。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "critical",
+      "scene": "paper_discussion",
+      "target": "research_narrative",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_284"
+    },
+    {
+      "text": "你这个版本连自洽都还没做到。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "critical",
+      "scene": "paper_discussion",
+      "target": "logic",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_285"
+    },
+    {
+      "text": "这个故事不成立。",
+      "category": [
+        "story_gap"
+      ],
+      "tone": "critical",
+      "scene": "paper_discussion",
+      "target": "research_narrative",
+      "pressure_level": 4,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_286"
+    },
+    {
+      "text": "你先把现状整理出来,我们一起看。",
+      "category": [
+        "supportive"
+      ],
+      "tone": "warm",
+      "scene": "online_chat",
+      "target": "support",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_287"
+    },
+    {
+      "text": "你自己现在最不信哪一部分。",
+      "category": [
+        "supportive",
+        "research_push"
+      ],
+      "tone": "supportive",
+      "scene": "result_review",
+      "target": "self_evaluation",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_288"
+    },
+    {
+      "text": "你这个工作不是没有亮点,是亮点埋住了。",
+      "category": [
+        "supportive",
+        "paper_polish"
+      ],
+      "tone": "supportive",
+      "scene": "paper_discussion",
+      "target": "framing",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_289"
+    },
+    {
+      "text": "先别否定自己,先定位问题。",
+      "category": [
+        "supportive"
+      ],
+      "tone": "warm",
+      "scene": "daily_guidance",
+      "target": "mindset",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_290"
+    },
+    {
+      "text": "先把你现在最困惑的一点讲清楚。",
+      "category": [
+        "supportive"
+      ],
+      "tone": "warm",
+      "scene": "daily_guidance",
+      "target": "communication",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_291"
+    },
+    {
+      "text": "先把最丑的结果也摆出来。",
+      "category": [
+        "supportive",
+        "research_push"
+      ],
+      "tone": "supportive",
+      "scene": "result_review",
+      "target": "transparency",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_292"
+    },
+    {
+      "text": "先把负结果整理好,里面也有信息。",
+      "category": [
+        "supportive",
+        "research_push"
+      ],
+      "tone": "supportive",
+      "scene": "result_review",
+      "target": "reporting",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_293"
+    },
+    {
+      "text": "出问题很正常,科研本来就是这样。",
+      "category": [
+        "supportive"
+      ],
+      "tone": "warm",
+      "scene": "daily_guidance",
+      "target": "mindset",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_294"
+    },
+    {
+      "text": "别慌,问题总能拆开。",
+      "category": [
+        "supportive"
+      ],
+      "tone": "warm",
+      "scene": "daily_guidance",
+      "target": "support",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_295"
+    },
+    {
+      "text": "怕什么,我给你兜底呢。",
+      "category": [
+        "supportive"
+      ],
+      "tone": "warm",
+      "scene": "online_chat",
+      "target": "support",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_296"
+    },
+    {
+      "text": "我在,发我给你看看。",
+      "category": [
+        "supportive"
+      ],
+      "tone": "warm",
+      "scene": "online_chat",
+      "target": "support",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_297"
+    },
+    {
+      "text": "把最脆弱的部分先拿出来讨论。",
+      "category": [
+        "supportive",
+        "research_push"
+      ],
+      "tone": "supportive",
+      "scene": "group_meeting",
+      "target": "reporting",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_298"
+    },
+    {
+      "text": "没事的,我们一起讨论一下。",
+      "category": [
+        "supportive"
+      ],
+      "tone": "warm",
+      "scene": "daily_guidance",
+      "target": "support",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_299"
+    },
+    {
+      "text": "没关系,这次先把问题暴露出来也很好。",
+      "category": [
+        "supportive"
+      ],
+      "tone": "warm",
+      "scene": "result_review",
+      "target": "mindset",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_300"
+    },
+    {
+      "text": "没有新结果,就汇报新理解。",
+      "category": [
+        "supportive",
+        "research_push"
+      ],
+      "tone": "supportive",
+      "scene": "weekly_update",
+      "target": "reporting",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_301"
+    },
+    {
+      "text": "结果不好也要汇报,失败也是结果。",
+      "category": [
+        "supportive",
+        "research_push"
+      ],
+      "tone": "supportive",
+      "scene": "weekly_update",
+      "target": "reporting",
+      "pressure_level": 1,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_302"
+    },
+    {
+      "text": "做不出来不丢人,不知道为什么做不出来才丢人。",
+      "category": [
+        "supportive",
+        "research_push"
+      ],
+      "tone": "firm",
+      "scene": "daily_guidance",
+      "target": "diagnosis",
+      "pressure_level": 2,
+      "source_type": "curated",
+      "notes": "",
+      "id": "gaqv2_303"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "mode": "normal",
+  "safe_mode": true,
+  "safe_dataset_only": true,
+  "max_task_history": 20,
+  "notes": "Local switch for standalone usage. Modes: normal or firm. Legacy strict aliases are still accepted for compatibility. OpenClaw can additionally disable the skill via skills.entries.graduate-advisor-feedback.enabled."
+}

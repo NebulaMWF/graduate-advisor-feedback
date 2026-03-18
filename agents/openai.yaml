@@ -1,0 +1,4 @@
+interface:
+  display_name: "Graduate Advisor Feedback"
+  short_description: "Strict advisor tone without abuse"
+  default_prompt: "Use $graduate-advisor-feedback to draft firm, task-focused graduate-advisor feedback for my paper or lab meeting."
